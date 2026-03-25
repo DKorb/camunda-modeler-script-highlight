@@ -1,10 +1,13 @@
 [![Community Extension](https://img.shields.io/badge/Community%20Extension-An%20open%20source%20community%20maintained%20project-FF4700)](https://github.com/camunda-community-hub/community)
 [![Compatible with: Camunda 7](https://img.shields.io/badge/Compatible%20with-Camunda%207-26d07c)](https://docs.camunda.org/)
 [![Lifecycle: Incubating](https://img.shields.io/badge/Lifecycle-Incubating-blue)](https://github.com/Camunda-Community-Hub/community/blob/main/extension-lifecycle.md#incubating-)
+[![Modeler: 5.12+](https://img.shields.io/badge/Modeler-5.12%2B-informational)](https://camunda.com/download/modeler/)
 
 # Camunda Modeler Script Highlight
 
 [Camunda Modeler](https://camunda.com/download/modeler/) plugin that replaces the default `<textarea>` in the properties panel with a full-featured code editor powered by [CodeMirror 6](https://codemirror.net/).
+
+![Editor Preview](docs/images/editor-preview.png)
 
 Works with **Script Tasks**, **Execution Listeners**, **Task Listeners**, and any other inline script field in the Camunda 7 properties panel.
 
@@ -20,8 +23,8 @@ Works with **Script Tasks**, **Execution Listeners**, **Task Listeners**, and an
 - `Ctrl+S` passthrough to Camunda Modeler
 
 **Multi-Language Support**
-- **Groovy** — keywords (`def`, `as`, `trait`, `it`), collection methods (`collect`, `findAll`, `each`, `inject`, `groupBy`)
-- **JavaScript** — Nashorn/GraalJS Java interop (`Java.type`, `java.util.HashMap`, `java.util.UUID`)
+- **Groovy** - keywords (`def`, `as`, `trait`, `it`), collection methods (`collect`, `findAll`, `each`, `inject`, `groupBy`)
+- **JavaScript** - Nashorn/GraalJS Java interop (`Java.type`, `java.util.HashMap`, `java.util.UUID`)
 - Auto-detection from the `scriptFormat` field in the properties panel
 
 **Themes**
@@ -111,6 +114,21 @@ Click **Theme Creator** in the toolbar to open the visual editor. Pick colors fo
 - [Webpack 5](https://webpack.js.org/) - bundler
 - [camunda-modeler-plugin-helpers](https://github.com/camunda/camunda-modeler-plugin-helpers) - plugin registration
 - Vanilla JS - no frameworks
+
+## Keyboard Shortcuts
+
+| Shortcut | Action |
+|---|---|
+| `Ctrl+S` | Save (passed to Camunda Modeler) |
+| `Ctrl+F` | Search |
+| `Ctrl+H` | Search & Replace |
+| `Ctrl+Z` | Undo |
+| `Ctrl+Shift+Z` | Redo |
+| `Tab` | Indent |
+| `Shift+Tab` | Dedent |
+| `Ctrl+/` | Toggle comment |
+| `Ctrl+D` | Select next occurrence |
+| `Alt+Up/Down` | Move line up/down |
 
 ## Contributing
 
