@@ -20,10 +20,8 @@ Works with **Script Tasks**, **Execution Listeners**, **Task Listeners**, and an
 - `Ctrl+S` passthrough to Camunda Modeler
 
 **Multi-Language Support**
-- **Groovy** - keywords (`def`, `as`, `trait`, `it`), collection methods (`collect`, `findAll`, `each`, `inject`)
-- **JavaScript** - Java interop completions (`HashMap`, `ArrayList`, `UUID`)
-- **Python** - Jython/Java import patterns, builtins (`str`, `int`, `len`, `range`)
-- **Java** - Camunda delegate classes, common Java types, annotations
+- **Groovy** — keywords (`def`, `as`, `trait`, `it`), collection methods (`collect`, `findAll`, `each`, `inject`, `groupBy`)
+- **JavaScript** — Nashorn/GraalJS Java interop (`Java.type`, `java.util.HashMap`, `java.util.UUID`)
 - Auto-detection from the `scriptFormat` field in the properties panel
 
 **Themes**
