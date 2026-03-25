@@ -1,34 +1,28 @@
 import {Compartment} from '@codemirror/state';
 import {groovy} from './groovy.js';
 import {javascript} from './javascript-lang.js';
-import {python} from './python-lang.js';
-import {java} from './java-lang.js';
 
 const FORMAT_MAP = {
     groovy: groovy,
     javascript: javascript,
     js: javascript,
-    python: python,
-    java: java,
 };
 
 const FORMAT_LABELS = {
     groovy: 'Groovy',
     javascript: 'JavaScript',
     js: 'JavaScript',
-    python: 'Python',
-    java: 'Java',
 };
 
 function getLanguageExtension(scriptFormat) {
     const key = (scriptFormat || '').toLowerCase().trim();
-    const factory = FORMAT_MAP[key] || java;
+    const factory = FORMAT_MAP[key] || groovy;
     return factory();
 }
 
 export function getLanguageLabel(scriptFormat) {
     const key = (scriptFormat || '').toLowerCase().trim();
-    return FORMAT_LABELS[key] || scriptFormat || 'Java';
+    return FORMAT_LABELS[key] || scriptFormat || 'Groovy';
 }
 
 export function detectScriptFormat(textarea) {
